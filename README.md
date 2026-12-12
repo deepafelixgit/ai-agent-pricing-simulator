@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/1a8ab4d2-e858-4323-88c6-6755cf3fdfcc
+
 # AI Agent Pricing Simulator (Vector Build)
 
 An executive pricing decision tool built for the President and Chief of Staff of **Vector Build** (a fictional company selling an AI app-building agent). It models subscription plans, included credit allowances, task effort tiers, overage, breakage, churn, and unit economics in real time, and supports scenario comparison, sensitivity analysis, and AI-drafted decision memos with automated numeric verification.
