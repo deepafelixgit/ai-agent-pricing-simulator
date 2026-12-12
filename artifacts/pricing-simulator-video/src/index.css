@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --paper: #f7f4ec;
+  --paper-2: #efe9db;
+  --ink: #152038;
+  --ink-soft: #5a6278;
+  --rule: #d9d1bf;
+  --blue: #1f5faf;
+  --ember: #db7a34;
+  --red: #c0392b;
+
+  --color-bg-light: var(--paper);
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-body: 'Geist', ui-sans-serif, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+}
+
+html, body, #root { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font-family: var(--font-body); }
+.serif { font-family: var(--font-display); letter-spacing: -0.025em; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.18em; font-size: 1.7vmin; color: var(--ink-soft); }
+.paper-grid { background-image: linear-gradient(rgba(21,32,56,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(21,32,56,.06) 1px, transparent 1px); background-size: 4vmin 4vmin; }

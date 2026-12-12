@@ -1,0 +1,29 @@
+kind = "video"
+videoAspectRatio = "16:9"
+previewPath = "/pricing-simulator-video/"
+title = "AI Agent Pricing Simulator — Showcase Video"
+description = "Short looping animated product showcase video for the Vector Build AI Agent Pricing Simulator."
+version = "1.0.0"
+id = "artifacts/pricing-simulator-video"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/pricing-simulator-video/" ]
+localPort = 20552
+
+[services.development]
+run = "pnpm --filter @workspace/pricing-simulator-video run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pricing-simulator-video", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/pricing-simulator-video/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20552"
+BASE_PATH = "/pricing-simulator-video/"

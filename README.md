@@ -13,6 +13,7 @@ An executive pricing decision tool built for the President and Chief of Staff of
 - **Gross Margin Tornado Chart**: One-at-a-time ±20% sensitivity analysis on any selected scenario, ranking key pricing, unit cost, and usage levers by total gross-margin dollar swing.
 - **AI Decision Memo & Numeric Fact-Checker**: Drafts a structured one-page executive decision memo comparing selected scenarios strictly from model outputs, automatically audits every number in the draft against computed model figures, and supports on-screen editing, saving with a scenario, and PDF export.
 - **How It's Calculated Page**: Plain-English walkthrough of every formula traced live through the currently loaded assumptions.
+- **Animated Product Showcase Video**: A 30-second, 16:9 looping motion-graphics film (`artifacts/pricing-simulator-video/`) built with React and Framer Motion using the simulator's live model figures and a custom instrumental soundtrack.
 
 ## Tech Stack
 
@@ -25,8 +26,9 @@ An executive pricing decision tool built for the President and Chief of Staff of
 
 ```text
 ├── artifacts/
-│   ├── pricing-simulator/   # React + Vite frontend & pricing calculation engine
-│   └── api-server/          # Express 5 API server (scenarios CRUD + AI decision memo)
+│   ├── pricing-simulator/        # React + Vite frontend & pricing calculation engine
+│   ├── pricing-simulator-video/  # 30-second 16:9 React/Framer Motion showcase video
+│   └── api-server/               # Express 5 API server (scenarios CRUD + AI decision memo)
 └── lib/
     ├── api-spec/            # OpenAPI 3.1 contract & Orval codegen config
     ├── api-client-react/    # Generated React Query hooks
