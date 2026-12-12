@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "AI Agent Pricing Simulator"
+description = "An executive decision tool for Vector Build's President and Chief of Staff to model AI app-building agent pricing plans, credit allowances, task effort tiers, overage, breakage, churn, and unit economics in real time."
+version = "1.0.0"
+id = "artifacts/pricing-simulator"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19504
+
+[services.development]
+run = "pnpm --filter @workspace/pricing-simulator run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pricing-simulator", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/pricing-simulator/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19504"
+BASE_PATH = "/"
